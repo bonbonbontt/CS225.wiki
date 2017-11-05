@@ -1,1 +1,2 @@
-Welcome to the CS225 wiki!
+Welcome to the CS225 wiki! @bonbonbontt
+
